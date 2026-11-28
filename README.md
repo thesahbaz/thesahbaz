@@ -19,10 +19,10 @@
 ---
 
 ```console
-Who am i?
+$ whoami
 name      : Şahbaz
 school    : 42 Istanbul (Common Core) · B.A. Philosophy, Mimar Sinan Fine Arts University
-writing   : philosophy, ai, blockchain and technology essays on Substack
+writing   : on philosophy, blockchain and AI technology essays on Substack 
 building  : toward AI systems that think as carefully as they compute
 ```
 
@@ -40,7 +40,7 @@ building  : toward AI systems that think as carefully as they compute
 
 <img src="https://skillicons.dev/icons?i=c,py,bash,linux,git,github" alt="C, Python, Bash, Linux, Git, GitHub">
 <img src="https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white" alt="VirtualBox">
-<img src="https://img.shields.io/badge/SSH_·_UFW_·_LVM-0d1117?style=for-the-badge&logo=gnubash&logoColor=5cff7f" alt="SSH, UFW, LVM">
+<img src="https://img.shields.io/badge/SSH_·_UFW_·_LVM-0d1117?style=for-the-badge&logo=gnubash&logoColor=5cff7f" alt="debian, SSH, UFW, LVM">
 
 ## Now
 
