@@ -7,8 +7,6 @@
 
 <sub>Want one? → <a href="https://github.com/thesahbaz/matrix-header">matrix-header</a></sub>
 
-<br><br>
-
 <a href="https://noontropy.substack.com"><img src="https://img.shields.io/badge/Substack-0d1117?style=for-the-badge&logo=substack&logoColor=5cff7f" alt="Substack"></a>
 <a href="https://cember.substack.com/"><img src="https://img.shields.io/badge/Substack-0d1117?style=for-the-badge&logo=substack&logoColor=5cff7f" alt="Substack"></a>
 <!-- LinkedIn: replace YOUR-LINKEDIN with your handle and uncomment
