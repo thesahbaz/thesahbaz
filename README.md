@@ -13,7 +13,6 @@
 <!-- LinkedIn: replace YOUR-LINKEDIN with your handle and uncomment
 <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 -->
-<img src="https://img.shields.io/badge/42_Istanbul-000000?style=for-the-badge&logo=42&logoColor=white" alt="42 Istanbul">
 
 </div>
 
