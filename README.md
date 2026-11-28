@@ -9,10 +9,11 @@
 
 <br><br>
 
-<a href="https://noontropy.substack.com"><img src="https://img.shields.io/badge/Substack-0d1117?style=for-the-badge&logo=substack&logoColor=5cff7f" alt="Substack"></a>
+<a href="https://noontropy.substack.com"><a href="https://cember.substack.com/"><img src="https://img.shields.io/badge/Substack-0d1117?style=for-the-badge&logo=substack&logoColor=5cff7f" alt="Substack"></a>
 <!-- LinkedIn: replace YOUR-LINKEDIN with your handle and uncomment
 <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 -->
+<img src="https://img.shields.io/badge/42_Istanbul-000000?style=for-the-badge&logo=42&logoColor=white" alt="42 Istanbul">
 
 </div>
 
