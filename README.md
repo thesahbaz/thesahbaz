@@ -38,7 +38,7 @@ building  : toward AI systems that think as carefully as they compute
 
 ## Toolbox
 
-<img src="https://skillicons.dev/icons?i=c,py,bash,linux,git,github" alt="C, Python, Bash, Linux, Git, GitHub, Debian">
+<img src="https://skillicons.dev/icons?i=c,py,bash,linux,git,github" alt="C, Python, Bash, Linux, Git, GitHub">
 <img src="https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white" alt="VirtualBox">
 <img src="https://img.shields.io/badge/SSH_·_UFW_·_LVM-0d1117?style=for-the-badge&logo=gnubash&logoColor=5cff7f" alt="SSH, UFW, LVM">
 
