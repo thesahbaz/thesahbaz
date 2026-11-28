@@ -20,13 +20,10 @@
 ---
 
 ```console
-thesahbaz@42istanbul:~$ whoami
+Who am i?
 name      : Şahbaz
-based     : Istanbul, Türkiye
 school    : 42 Istanbul (Common Core) · B.A. Philosophy, Mimar Sinan Fine Arts University
-work      : founder of a content & social media studio · ex risk-management intern @ Moka United
-community : president, blockchain & fintech club @ 42 Istanbul
-writing   : philosophy, blockchain and technology essays on Substack
+writing   : philosophy, ai, blockchain and technology essays on Substack
 building  : toward AI systems that think as carefully as they compute
 ```
 
@@ -39,17 +36,18 @@ building  : toward AI systems that think as carefully as they compute
 | [get_next_line](https://github.com/thesahbaz/get_next_line) | Line-by-line reader for any file descriptor, built on a static buffer | C |
 | [printf](https://github.com/thesahbaz/printf) | A re-implementation of `printf` with variadic arguments | C |
 | [Libft](https://github.com/thesahbaz/Libft) | My own C standard library: libc functions, strings, memory and linked lists | C |
-| [python01](https://github.com/thesahbaz/python01) | 42's Python track: from basics toward OOP | Python |
 
 ## Toolbox
 
 <img src="https://skillicons.dev/icons?i=c,py,bash,linux,git,github" alt="C, Python, Bash, Linux, Git, GitHub">
+<img src="https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white" alt="VirtualBox">
+<img src="https://img.shields.io/badge/SSH_·_UFW_·_LVM-0d1117?style=for-the-badge&logo=gnubash&logoColor=5cff7f" alt="SSH, UFW, LVM">
 
 ## Now
 
-- 🧱 Working through the 42 Common Core: C systems projects and the new Python/OOP track
+- 🧱 Working through the 42 Common Core: C systems projects, the new Python/OOP track and LLM integrated systems
 - 🏦 Exploring fintech: payments, risk and compliance
-- ✍️ Writing at the crossroads of philosophy, blockchain and AI
+- ✍️ Writing at the blockchain and AI
 
 ---
 
